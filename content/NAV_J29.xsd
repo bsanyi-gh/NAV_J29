@@ -2,10 +2,10 @@
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:baseForm="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J29/3.5.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J29/3.7.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J29/3.5.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J29/3.7.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
@@ -10486,8 +10486,8 @@
          <documentation>Termék adatok</documentation>
       </annotation>
       <all>
-         <element name="Chain_120039"
-                  type="tns:Chain_NAV_J29_120039_Type"
+         <element name="Chain_120114"
+                  type="tns:Chain_NAV_J29_120114_Type"
                   minOccurs="0"
                   meta:metaType="ChainMetaType">
             <annotation>
@@ -10554,8 +10554,8 @@
          <documentation>Alkoholtermék azonosítása</documentation>
       </annotation>
       <all>
-         <element name="Chain_120108"
-                  type="tns:Chain_NAV_J29_120108_Type"
+         <element name="Chain_120152"
+                  type="tns:Chain_NAV_J29_120152_Type"
                   minOccurs="0"
                   meta:metaType="ChainMetaType">
             <annotation>
@@ -10564,19 +10564,19 @@
          </element>
       </all>
    </complexType>
-   <complexType name="Chain_NAV_J29_120039_Type">
+   <complexType name="Chain_NAV_J29_120114_Type">
       <annotation>
          <documentation>Termék adatok</documentation>
       </annotation>
       <sequence>
-         <element name="Chain_elem" minOccurs="0" maxOccurs="99">
+         <element name="Chain_elem" minOccurs="0" maxOccurs="3465">
             <annotation>
                <documentation>Lánc ismétlődő elemei</documentation>
             </annotation>
             <complexType>
                <sequence>
-                  <element name="FieldGroup_120040"
-                           type="tns:FieldGroup_NAV_J29_120040_Type"
+                  <element name="FieldGroup_120116"
+                           type="tns:FieldGroup_NAV_J29_120116_Type"
                            minOccurs="1"
                            meta:metaType="FieldGroupMetaType">
                      <annotation>
@@ -10612,19 +10612,19 @@
          </element>
       </sequence>
    </complexType>
-   <complexType name="Chain_NAV_J29_120108_Type">
+   <complexType name="Chain_NAV_J29_120152_Type">
       <annotation>
          <documentation>Alkoholtermék azonosítása</documentation>
       </annotation>
       <sequence>
-         <element name="Chain_elem" minOccurs="0" maxOccurs="99">
+         <element name="Chain_elem" minOccurs="0" maxOccurs="2178">
             <annotation>
                <documentation>Lánc ismétlődő elemei</documentation>
             </annotation>
             <complexType>
                <sequence>
-                  <element name="FieldGroup_120110"
-                           type="tns:FieldGroup_NAV_J29_120110_Type"
+                  <element name="FieldGroup_120154"
+                           type="tns:FieldGroup_NAV_J29_120154_Type"
                            minOccurs="1"
                            meta:metaType="FieldGroupMetaType">
                      <annotation>
@@ -10871,7 +10871,7 @@
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (ILLET_IRSZ)</documentation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Illetékes Igazgatóság irányítószáma (ILLET_IRSZ)</documentation>
             </annotation>
             <simpleType>
                <restriction base="string">
@@ -11237,7 +11237,7 @@
          </element>
       </all>
    </complexType>
-   <complexType name="FieldGroup_NAV_J29_120040_Type">
+   <complexType name="FieldGroup_NAV_J29_120116_Type">
       <annotation>
          <documentation>Termék adatok</documentation>
       </annotation>
@@ -11348,7 +11348,7 @@
          </element>
       </all>
    </complexType>
-   <complexType name="FieldGroup_NAV_J29_120110_Type">
+   <complexType name="FieldGroup_NAV_J29_120154_Type">
       <annotation>
          <documentation>Alkoholtermék azonosítása</documentation>
       </annotation>
